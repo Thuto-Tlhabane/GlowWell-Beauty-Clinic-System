@@ -140,6 +140,12 @@ The application was tested locally using XAMPP. The project user guide records 1
 - Database backup functionality.
 - Improved handling of simultaneous booking requests.
 
+## Portfolio Case Study
+
+For a detailed overview of the project, technologies,
+features and development process, view the
+[GlowWell Portfolio Case Study (PDF)](GlowWell_Portfolio_Case_Study.pdf).
+
 ## Project Repository
 
 [View GlowWell on GitHub](https://github.com/thuto-tlhabane/GlowWell-Beauty-Clinic-System)
