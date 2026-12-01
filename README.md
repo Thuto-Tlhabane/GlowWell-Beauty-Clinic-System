@@ -51,7 +51,7 @@ The system uses six main database tables:
 5. Appointments
 6. Staff Schedules
 
-The database structure is included in the `Database` folder.
+The database structure is included in the repository's main folder in `glowwell_db.sql`.
 
 ## Appointment Validation
 
