@@ -81,7 +81,7 @@ The screenshots below provide visual examples of the system's interface and func
 
 ### Homepage
 
-![GlowWell Homepage](GlowWell%20Homepage.PNG)
+![GlowWell Homepage](Glowwell%20Homepage.PNG)
 
 ### Customer Registration
 
